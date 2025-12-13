@@ -562,6 +562,7 @@ This package is open-sourced software licensed under the [MIT license](LICENSE).
 
 For issues and questions:
 
+- Email: roy@xmultibyte.com
 - Issues: [GitHub Issues](https://github.com/x-multibyte/laravel-oneui/issues)
 - Documentation: [Component Guide](COMPONENT_GUIDE.md)
 - Examples: Visit `/oneui/examples/kitchen-sink` after installation
