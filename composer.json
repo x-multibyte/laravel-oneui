@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "name": "x-multibyte/laravel-oneui",
+  "description": "OneUI Blade Component for Laravel.",
+  "keywords": [
+    "laravel",
+    "laravel-package",
+    "oneui",
+    "blade"
+  ],
+  "homepage": "https://github.com/x-multibyte/laravel-oneui",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Roy",
+      "email": "roy@xmultibyte.com",
+      "homepage": "https://github.com/x-multibyte"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^11.0|^12.0"
+  },
+  "require-dev": {
+    "pestphp/pest": "^4.0",
+    "pestphp/pest-plugin-laravel": "^4.0",
+    "pestphp/pest-plugin-browser": "^4.1",
+    "laravel/dusk": "^8.3",
+    "orchestra/testbench": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "XMultibyte\\OneUI\\": "src/"
+    },
+    "files": [
+      "src/Support/helpers.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "XMultibyte\\OneUI\\OneUIServiceProvider"
+      ],
+      "aliases": {
+        "OneUI": "XMultibyte\\OneUI\\Facades\\OneUI"
+      }
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}

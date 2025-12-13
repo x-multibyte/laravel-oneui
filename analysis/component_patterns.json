@@ -1,0 +1,302 @@
+{
+  "alerts": {
+    "file": "be_ui_alerts.html",
+    "count": 24,
+    "patterns": [
+      {
+        "type": "primary",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a primary message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "secondary",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a secondary message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "success",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a successful message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "info",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is an informational message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "warning",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a warning message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "danger",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is an error message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "dark",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a dark alert message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "light",
+        "classes": "alert-dismissible",
+        "content": "<p class=\"mb-0\">\n                      This is a light alert message with a <a class=\"alert-link\" href=\"javascript:void(0)\">link</a>!\n                    </p>\n                    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\" aria-label=\"Close\"></button>",
+        "dismissible": true,
+        "with_icon": false
+      },
+      {
+        "type": "primary",
+        "classes": "d-flex align-items-center",
+        "content": "<div class=\"flex-shrink-0\">\n                      <i class=\"fa fa-fw fa-globe\"></i>",
+        "dismissible": false,
+        "with_icon": true
+      },
+      {
+        "type": "secondary",
+        "classes": "d-flex align-items-center",
+        "content": "<div class=\"flex-shrink-0\">\n                      <i class=\"fa fa-fw fa-university\"></i>",
+        "dismissible": false,
+        "with_icon": true
+      }
+    ]
+  },
+  "buttons": {
+    "file": "be_ui_buttons.html",
+    "count": 165,
+    "patterns": [
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-times\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-arrow-down opacity-50 me-1\"></i> Load More..",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"far fa-fw fa-moon\" data-dark-mode-icon></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-brush\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-times\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-bars\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-search\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<img class=\"rounded-circle\" src=\"assets/media/avatars/avatar10.jpg\" alt=\"Header Avatar\" style=\"width: 21px;\">\n                <span class=\"d-none d-sm-inline-block ms-2\">John</span>\n                <i class=\"fa fa-fw fa-angle-down d-none d-sm-inline-block opacity-50 ms-1 mt-1\"></i>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-bell\"></i>\n                <span class=\"text-primary\">•</span>",
+        "has_icon": true
+      },
+      {
+        "variant": "sm",
+        "content": "<i class=\"fa fa-fw fa-list-ul fa-flip-horizontal\"></i>",
+        "has_icon": true
+      }
+    ]
+  },
+  "blocks": {
+    "file": "be_blocks_styles.html",
+    "count": 59,
+    "patterns": [
+      {
+        "classes": "block block-transparent pull-x pull-t",
+        "has_header": true,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block block-transparent pull-x pull-t\">\n            <ul class=\"nav nav-tabs nav-tabs-block nav-justified\" role=\"tablist\">\n              <li class=\"nav-item\">\n                <button type=\""
+      },
+      {
+        "classes": "block-content",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content\">\n                    <!-- Activity List -->\n                    <ul class=\"nav-items mb-0\">\n                      <li>\n                        <a class=\"text-dark d-flex py-"
+      },
+      {
+        "classes": "block block-transparent",
+        "has_header": true,
+        "has_content": false,
+        "has_footer": false,
+        "html": "<div class=\"block block-transparent\">\n                  <div class=\"block-header block-header-default\">\n                    <h3 class=\"block-title\">Online Friends</h3>\n                    <div class=\""
+      },
+      {
+        "classes": "block-content",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content\">\n                    <!-- Users Navigation -->\n                    <ul class=\"nav-items mb-0\">\n                      <li>\n                        <a class=\"d-flex py-2\" href"
+      },
+      {
+        "classes": "block block-transparent mb-0",
+        "has_header": true,
+        "has_content": false,
+        "has_footer": false,
+        "html": "<div class=\"block block-transparent mb-0\">\n                  <div class=\"block-header block-header-default\">\n                    <h3 class=\"block-title\">Quick Settings</h3>\n                    <div cl"
+      },
+      {
+        "classes": "block-content",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content\">\n                    <!-- Quick Settings Form -->\n                    <form action=\"be_pages_dashboard.html\" method=\"POST\" onsubmit=\"return false;\">\n                      <d"
+      },
+      {
+        "classes": "block block-transparent mb-0",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block block-transparent mb-0\">\n                  <!-- Stats -->\n                  <div class=\"block-content\">\n                    <div class=\"row items-push pull-t\">\n                      "
+      },
+      {
+        "classes": "block-content block-content-full block-content-sm bg-body-light",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content block-content-full block-content-sm bg-body-light\">\n                    <div class=\"row\">\n                      <div class=\"col-6\">\n                        <span class=\"fs-sm"
+      },
+      {
+        "classes": "block-content",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content\">\n                    <ul class=\"nav-items push\">\n                      <li>\n                        <a class=\"text-dark d-flex py-2\" href=\"javascript:void(0)\">\n             "
+      },
+      {
+        "classes": "block-content block-content-full block-content-sm bg-body-light",
+        "has_header": false,
+        "has_content": true,
+        "has_footer": false,
+        "html": "<div class=\"block-content block-content-full block-content-sm bg-body-light\">\n                    <div class=\"row\">\n                      <div class=\"col-6\">\n                        <span class=\"fs-sm"
+      }
+    ]
+  },
+  "dropdowns": {
+    "file": "be_ui_dropdowns.html",
+    "count": 43,
+    "patterns": [
+      {
+        "html": "<div class=\"dropdown\">\n              <button type=\"button\" class=\"btn btn-sm btn-alt-secondary\" id=\"sidebar-dark-mode-dropdown\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                <i class=\"far fa-fw fa-moon\" data-dark-mode-icon></i>\n              </button>\n        "
+      },
+      {
+        "html": "<div class=\"dropdown\">\n              <button type=\"button\" class=\"btn btn-sm btn-alt-secondary\" id=\"sidebar-themes-dropdown\" data-bs-auto-close=\"outside\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                <i class=\"fa fa-fw fa-brush\"></i>\n              </button>\n  "
+      },
+      {
+        "html": "<div class=\"dropdown-divider d-dark-none\"></div>"
+      },
+      {
+        "html": "<div class=\"dropdown d-inline-block ms-2\">\n              <button type=\"button\" class=\"btn btn-sm btn-alt-secondary d-flex align-items-center\" id=\"page-header-user-dropdown\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                <img class=\"rounded-circle\" src=\"assets/m"
+      },
+      {
+        "html": "<div class=\"dropdown d-inline-block ms-2\">\n              <button type=\"button\" class=\"btn btn-sm btn-alt-secondary\" id=\"page-header-notifications-dropdown\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                <i class=\"fa fa-fw fa-bell\"></i>\n                <span cla"
+      },
+      {
+        "html": "<div class=\"dropdown\">\n                    <button type=\"button\" class=\"btn btn-primary dropdown-toggle\" id=\"dropdown-default-primary\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                      Dropdown\n                    </button>\n                    <div class=\"dr"
+      },
+      {
+        "html": "<div class=\"dropdown\">\n                    <button type=\"button\" class=\"btn btn-secondary dropdown-toggle\" id=\"dropdown-default-secondary\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                      Dropdown\n                    </button>\n                    <div class"
+      },
+      {
+        "html": "<div class=\"dropdown\">\n                    <button type=\"button\" class=\"btn btn-success dropdown-toggle\" id=\"dropdown-default-success\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                      Dropdown\n                    </button>\n                    <div class=\"dr"
+      },
+      {
+        "html": "<div class=\"dropdown\">\n                    <button type=\"button\" class=\"btn btn-info dropdown-toggle\" id=\"dropdown-default-info\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                      Dropdown\n                    </button>\n                    <div class=\"dropdown"
+      },
+      {
+        "html": "<div class=\"dropdown\">\n                    <button type=\"button\" class=\"btn btn-warning dropdown-toggle\" id=\"dropdown-default-warning\" data-bs-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\">\n                      Dropdown\n                    </button>\n                    <div class=\"dr"
+      }
+    ]
+  },
+  "navigation": {
+    "file": "be_ui_navigation.html",
+    "count": 13,
+    "patterns": [
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav id=\"sidebar\" aria-label=\"Main Navigation\">\n        <!-- Side Header -->\n        <div class=\"content-header\">\n          <!-- Logo -->\n          <a class=\"fw-semibold text-dual\" href=\"index.html\">\n            <span class=\"smini-visible\">\n              <i class=\"fa fa-circle-notch text-primary\"></"
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav class=\"flex-shrink-0 mt-3 mt-sm-0 ms-sm-3\" aria-label=\"breadcrumb\">\n                <ol class=\"breadcrumb breadcrumb-alt\">\n                  <li class=\"breadcrumb-item\">\n                    <a class=\"link-fx\" href=\"javascript:void(0)\">Elements</a>\n                  </li>\n                  <li c"
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination pagination-sm\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n                "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n                            <i"
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination pagination-lg\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n                "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination pagination-sm\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" tabindex=\"-1\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n  "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" tabindex=\"-1\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n                "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination pagination-lg\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" tabindex=\"-1\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n  "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" tabindex=\"-1\" aria-label=\"Previous\">\n                          <span aria-hidden=\"true\">\n                "
+      },
+      {
+        "has_tabs": false,
+        "has_pills": false,
+        "html": "<nav aria-label=\"Page navigation\">\n                    <ul class=\"pagination justify-content-center\">\n                      <li class=\"page-item\">\n                        <a class=\"page-link\" href=\"javascript:void(0)\" tabindex=\"-1\" aria-label=\"Previous\">\n                          <span aria-hidden=\""
+      }
+    ]
+  }
+}
