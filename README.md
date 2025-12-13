@@ -562,9 +562,9 @@ This package is open-sourced software licensed under the [MIT license](LICENSE).
 
 For issues and questions:
 
-- Email: support@pixelcave.com
 - Issues: [GitHub Issues](https://github.com/x-multibyte/laravel-oneui/issues)
-- Documentation: [OneUI Docs](https://pixelcave.com/products/oneui/documentation)
+- Documentation: [Component Guide](COMPONENT_GUIDE.md)
+- Examples: Visit `/oneui/examples/kitchen-sink` after installation
 
 ---
 
