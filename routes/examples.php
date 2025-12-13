@@ -1,14 +1,14 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use XMultibyte\OneUI\Http\Controllers\PageController;
+use XMultibyte\OneUI\Http\Controllers\ExampleController;
 use XMultibyte\OneUI\Http\Controllers\DashbordController;
 
 // Page Examples (Original)
 Route::prefix('pages')->group(function () {
-    Route::get('login', [ PageController::class, 'login' ])->name('pages.login');
-    Route::get('register', [ PageController::class, 'register' ])->name('pages.register');
-    Route::get('elements', [ PageController::class, 'elements' ])->name('pages.elements');
+    Route::get('login', [ ExampleController::class, 'login' ])->name('pages.login');
+    Route::get('register', [ ExampleController::class, 'register' ])->name('pages.register');
+    Route::get('elements', [ ExampleController::class, 'elements' ])->name('pages.elements');
     Route::get('dashboard', [ DashbordController::class, 'index' ])->name('pages.dashboard');
 });
 
